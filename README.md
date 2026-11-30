@@ -1,20 +1,18 @@
-# 钟国发 · Jazoe
+# 钟国发（Jazoe）
 
-AI 应用落地与智能体实施工程师（深圳 / 广州）  
-在线作品集（含实拍界面）：**[jazoe-1.github.io](https://jazoe-1.github.io)**
+深圳 / 广州 · 2003 年生 · 平时在做 AI 应用落地和智能体实施。  
+把能直接看图的实拍界面、试穿成图和实机录像放到了 **[jazoe-1.github.io](https://jazoe-1.github.io)**。
 
----
+主要用 Codex、Claude Code 配合 Dify、RAGFlow 干业务交付：做过政企离线问答、企业双引擎知识库、存量系统排雷和国产算力压测，大二起也给淘宝服饰商家做过上万张 AI 商业图。
 
-专注把大模型原型推向真实业务验收：多模态与 RAG 产品化、政企完全离线智能体实施、复杂存量系统质量排雷与国产算力压测诊断。
+### 做过的几个项目
 
-### 代表作品
-
-- **Vision SOP** — 项目交接知识库与长录屏 AI 精炼工作台（混合真值边界 F1 = 1.0、纯 CPU 评测 Paraformer-zh & PP-OCRv6）· [界面实拍](https://jazoe-1.github.io/#case-vision-sop)
-- [**生平 · life-scribe**](https://github.com/jazoe-1/life-scribe) — 本地优先、按次授权的跨端双语 AI 私书（Web / Expo / Tauri macOS · 三星真机实测）· [实拍对照](https://jazoe-1.github.io/#case-life-scribe)
-- [**LAN AI Bridge**](https://github.com/jazoe-1/lan-ai-bridge) — 零三方依赖跨平台 AI 协作与会话架构审计三件套（Python 3.12+ 纯标准库 · MCP）· [界面实拍](https://jazoe-1.github.io/#case-lan)
-- **Lapwing** — 本地 3D 具身交互 AI 角色系统（ChromaDB 双轨记忆 + 神经全身姿态与表情 + Unity 实机闭环）· [运行实拍](https://jazoe-1.github.io/#case-lapwing)
-- [**OpenClaw Dify Expert Agent**](https://github.com/jazoe-1/openclaw-dify-expert-agent) — 面向真实 Dify 节点与工具能力面的多智能体构建与质量门禁（Python）
+- **Aii Studio（VTO）与电商服饰 AI 出图** — ComfyUI / LoRA 与 `TASK / CHANGES / UNCHANGED` 提示词规范（10,000+ 商业成图），在 React 模板上二次开发 28/29 commits 接入虚拟试穿、多机位套图与视频网关 · [多角度成图](https://jazoe-1.github.io/#vto)
+- **Vision SOP** — 把 GitHub 仓库、文档和长操作录屏放进同一个交接工作区，结合视觉变化检测与词级语音对齐去掉无语音静态等待段（混合真值边界 F1 = 1.0，本地纯 CPU 实测 Paraformer-zh INT8 & PP-OCRv6）· [实拍界面](https://jazoe-1.github.io/#vision-sop)
+- [**生平（life-scribe）**](https://github.com/jazoe-1/life-scribe) — 本地优先的个人私书（Web / Expo / Tauri macOS，约 2 秒本地加密保存、按次授权调用模型、绝不覆盖原话，三星 Note9 真机实测）· [实拍对照](https://jazoe-1.github.io/#life-scribe)
+- **Lapwing** — 本地 3D 对话角色（ChromaDB 记忆 + DPoser-X/SMPL-X 全身/手指姿态与 ARKit 表情，~30 FPS 驱动 Unity；已修碰撞跳手和普通话缺音素静音）· [实机录像](https://jazoe-1.github.io/#lapwing)
+- [**LAN AI Bridge**](https://github.com/jazoe-1/lan-ai-bridge) — 纯 Python 3.12+ 标准库零依赖三件套（局域网只读 MCP 文件桥、跟着 Codex/Claude 会话实时刷新的本地网页阅读器、简历源码溯源脚本）· [界面实拍](https://jazoe-1.github.io/#lan-ai-bridge)
 
 ---
 
-<sub>联系：1875150694@qq.com · 完整作品与脱敏企业交付见 <a href="https://jazoe-1.github.io">jazoe-1.github.io</a></sub>
+<sub>联系：1875150694@qq.com · 完整项目记录和脱敏工作项目见 <a href="https://jazoe-1.github.io">jazoe-1.github.io</a></sub>
